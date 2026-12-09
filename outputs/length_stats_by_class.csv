@@ -1,0 +1,3 @@
+label,count,mean,median,std
+ham,4518,70.86,53.0,56.58
+spam,642,137.41,148.0,29.98

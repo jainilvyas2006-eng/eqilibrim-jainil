@@ -1,0 +1,13 @@
+{
+  "accuracy": 0.9844961240310077,
+  "precision_spam": 0.9745762711864406,
+  "recall_spam": 0.8984375,
+  "f1_spam": 0.9349593495934959,
+  "selected_model": "Multinomial NB",
+  "tn": 901,
+  "fp": 3,
+  "fn": 13,
+  "tp": 115,
+  "n_train": 4128,
+  "n_test": 1032
+}

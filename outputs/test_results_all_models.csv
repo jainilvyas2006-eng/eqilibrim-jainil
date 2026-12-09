@@ -1,0 +1,4 @@
+,accuracy,precision_spam,recall_spam,f1_spam
+Dummy (most_frequent),0.876,0.0,0.0,0.0
+Multinomial NB,0.9845,0.9746,0.8984,0.935
+Logistic Regression,0.9864,0.9453,0.9453,0.9453
